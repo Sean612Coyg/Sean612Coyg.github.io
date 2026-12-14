@@ -405,7 +405,9 @@ To improve, we have to either borrow Kaiden's scanning program or develop one ou
 
 
 
+## UPDATE
 
+Right now we are in a pretty good shape. Right now we have to improve the actual scanning for our 3-D scanner by lifting the sensor, slowing down the turning speed of the object spinner and stabilizing the sensor. 
 
 
 
