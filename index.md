@@ -35,6 +35,13 @@ DIY 3-D scanner
 
 [View my 3-D Scanner project](3-D scanner.md)
 
+## Personal interest
+
+National Geographic Article
+
+[View my personal interest project](NatGeo_Inspirations.md)
+
+
 
 ## Experiences
 I have experiences with coding python, some c++, Arduino, and circuits. 
