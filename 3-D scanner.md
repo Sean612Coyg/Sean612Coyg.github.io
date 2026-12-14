@@ -366,8 +366,33 @@ Our current program is designed mainly to test whether the motors can rotate con
 
 ### Physical Design
 
-<img width="1702" height="1276" alt="18849c3f712d696c26f47cd1121db29f" src="https://github.com/user-attachments/assets/6ca6ce01-8d4d-4c94-a1d7-8bf4373ddf0b" />
+<img width="70%" alt="18849c3f712d696c26f47cd1121db29f" src="https://github.com/user-attachments/assets/6ca6ce01-8d4d-4c94-a1d7-8bf4373ddf0b" />
 
+
+
+
+
+
+
+
+
+### Week Back
+
+After taking a break and returning, we decided to get straight into the input of the x and y axis for our project. It took a while for AI to help us generate the html that helped us visualize the 3-D scanned object but it turned out excellent. We were able to do it and here is the pictures with what we were able to get.
+
+
+<img width="70%" alt="32b5d159e0ae216bec95d525031559cb" src="https://github.com/user-attachments/assets/6d607f16-1fc7-4339-a840-47a833dd5d63" />
+
+In here, even though we still have aspects to improve such as mapping out the object, it was a great leap forward into creating an actual 3-D scanner. We could lift the sharp sensor whilst spinning the object to get a 360 scan. This would dramatically increase the scanning result.
+
+
+
+### Physical design updated
+
+
+<p align="center">
+  <img width="45%" alt="c9ce527a42d5bf41563c6c8d3e4dfc02" src="https://github.com/user-attachments/assets/ba8c164a-70a5-46fd-a797-f32b004710d7" />
+</p>
 
 
 
@@ -376,6 +401,7 @@ Our current program is designed mainly to test whether the motors can rotate con
 We still had not finished the project yet, lacking the ability to actually scan the object and export it onto a website or program. However, we are really close to that as we have a functioning pulley system that allows the sharp sensor to scan the object at anywhere and having no major scanning flaws. 
 
 To improve, we have to either borrow Kaiden's scanning program or develop one ourselves and export the 3-D scan.
+
 
 
 
